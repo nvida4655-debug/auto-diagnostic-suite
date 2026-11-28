@@ -1,0 +1,36 @@
+Auto Diagnostic Suite
+Copyright 2026 William Dahl
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It bundles data converted from third-party projects. Each keeps its own
+license, which applies to those files instead of the Apache License:
+
+- public/obdex/        From OBDex (https://github.com/foerbsnavi/obdex).
+                       CC0 1.0 (public domain). Split into one file per
+                       code group by scripts/build-obdex.mjs.
+- public/brand-codes/  From dtc-database (https://github.com/Wal33D/dtc-database).
+                       MIT License. Converted into one file per brand by
+                       scripts/build-brand-codes.mjs.
+- public/brand-readings/, public/diesel-readings/ (OBDb entries)
+                       From the OBDb community database (https://github.com/OBDb).
+                       Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+                       Readings were filtered, sorted and regrouped by brand and
+                       model; these adapted files are shared under CC BY-SA 4.0.
+- public/diesel-readings/ (Opel, Vauxhall and Chevrolet EDC17 entries)
+                       From ESP32-LGVL-OBD2-DPF-Monitor by miery (MIT License),
+                       re-entered in this project's own format.
+- public/can-signals/  From comma.ai opendbc (https://github.com/commaai/opendbc).
+                       MIT License. Converted to a simpler format by
+                       scripts/build-can-signals.mjs.
+
+Fonts (Montserrat, Chakra Petch, JetBrains Mono) are under the SIL Open Font
+License 1.1. Software dependencies keep their own licenses, listed in
+package.json and in each package.
+
+Some features follow ideas from other open projects; no code was copied from
+them. They are credited in code comments and on the app's
+"Credits and licenses" page.
+
+Car makers' names are trademarks of their owners. This project is not
+affiliated with or endorsed by any car maker.
